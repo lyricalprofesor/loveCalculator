@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    background-image: url(./love.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#content-box{
+    width: 400px;
+    height: 550px;
+    background-color: black;
+    padding: 20px;
+    margin: 0 auto;
+    margin-top: 50px;
+    border-radius: 20px;
+}
+#logo{
+    width: 5rem;
+    height: 5rem;
+    border: 5px solid red;
+    border-radius: 100px;
+}
+#calculate{
+    width: 150px;
+    height: 50px;
+    background-color: pink;
+    font-size: 20px;
+    border-radius: 10px;
+}
+#result-message{
+    font-size: 20px;
+}
+#result-percentage{
+    font-size: 30px;
+    color: rgb(224, 53, 81);
+}
